@@ -1,0 +1,9 @@
+﻿node_modules/
+Cypress/downloads/
+cypress/downloads/
+Cypress/screenshots/
+cypress/screenshots/
+Cypress/videos/
+cypress/videos/
+.env
+.DS_Store

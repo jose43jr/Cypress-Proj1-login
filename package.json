@@ -1,0 +1,15 @@
+{
+  "name": "projeto-01-login-saucedemo",
+  "version": "1.0.0",
+  "description": "Projeto 01 – Teste de Login (SauceDemo)\r Objetivo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  }
+}
